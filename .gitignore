@@ -1,0 +1,55 @@
+# Ignore personal configuration and sensitive files
+evolution-config.yaml
+.env
+.env.*
+
+# Ignore evolution output (personal data)
+memory/
+memory/evolution/
+
+# Ignore OpenClaw internal files
+.openclaw/
+*.jsonl
+
+# Ignore session logs
+sessions/
+
+# Ignore API keys and credentials
+*credentials*
+*secret*
+*token*
+*.pem
+*.key
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.*.swp
+
+# Ignore Node.js (if using npm scripts)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Ignore build outputs
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Keep example config
+!evolution-config.example.yaml
+
+# Keep example outputs
+!examples/
+!examples/**/*.md
